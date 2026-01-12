@@ -1,4 +1,5 @@
-import OpenAI from "openai";
+
+
 
 const openai = process.env.REACT_APP_OPENAI_KEY ? new OpenAI({
   apiKey: process.env.REACT_APP_OPENAI_KEY,
