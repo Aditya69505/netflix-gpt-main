@@ -1,0 +1,128 @@
+[debug] [2026-01-12T05:46:04.232Z] ----------------------------------------------------------------------
+[debug] [2026-01-12T05:46:04.236Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-01-12T05:46:04.237Z] CLI Version:   15.2.1
+[debug] [2026-01-12T05:46:04.237Z] Platform:      win32
+[debug] [2026-01-12T05:46:04.237Z] Node Version:  v22.20.0
+[debug] [2026-01-12T05:46:04.237Z] Time:          Mon Jan 12 2026 11:16:04 GMT+0530 (India Standard Time)
+[debug] [2026-01-12T05:46:04.238Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-01-12T05:46:04.240Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Aditya Kumar\Desktop\netflix-gpt-main
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[debug] [2026-01-12T05:46:09.201Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-01-12T05:46:09.201Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-01-12T05:47:12.451Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-12T05:47:12.451Z] > authorizing via signed-in user (waditya2345@gmail.com)
+[debug] [2026-01-12T05:47:12.453Z] Checked if tokens are valid: false, expires at: 1761032312537
+[debug] [2026-01-12T05:47:12.454Z] Checked if tokens are valid: false, expires at: 1761032312537
+[debug] [2026-01-12T05:47:12.454Z] > refreshing access token with scopes: []
+[debug] [2026-01-12T05:47:12.455Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-01-12T05:47:12.455Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-12T05:47:12.592Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-01-12T05:47:12.593Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-01-12T05:47:12.608Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 [none]
+[debug] [2026-01-12T05:47:13.092Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 403
+[debug] [2026-01-12T05:47:13.092Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-01-12T05:47:13.093Z] Request to https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 had HTTP Error: 403, The caller does not have permission
+[debug] [2026-01-12T05:47:13.190Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:320:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get Firebase project netflixdemot-86269. Please make sure the project exists and your account has permission to access it.
+[debug] [2026-01-12T05:54:53.653Z] ----------------------------------------------------------------------
+[debug] [2026-01-12T05:54:53.666Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-01-12T05:54:53.666Z] CLI Version:   15.2.1
+[debug] [2026-01-12T05:54:53.666Z] Platform:      win32
+[debug] [2026-01-12T05:54:53.666Z] Node Version:  v22.20.0
+[debug] [2026-01-12T05:54:53.667Z] Time:          Mon Jan 12 2026 11:24:53 GMT+0530 (India Standard Time)
+[debug] [2026-01-12T05:54:53.667Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Aditya Kumar\Desktop\netflix-gpt-main
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-01-12T05:55:49.434Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-12T05:55:49.434Z] > authorizing via signed-in user (waditya2345@gmail.com)
+[debug] [2026-01-12T05:55:49.436Z] Checked if tokens are valid: true, expires at: 1768200431593
+[debug] [2026-01-12T05:55:49.436Z] Checked if tokens are valid: true, expires at: 1768200431593
+[debug] [2026-01-12T05:55:49.437Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 [none]
+[debug] [2026-01-12T05:55:50.086Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 403
+[debug] [2026-01-12T05:55:50.087Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-01-12T05:55:50.088Z] Request to https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 had HTTP Error: 403, The caller does not have permission
+[debug] [2026-01-12T05:55:50.194Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:320:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get Firebase project netflixdemot-86269. Please make sure the project exists and your account has permission to access it.
+[debug] [2026-01-12T06:00:05.608Z] ----------------------------------------------------------------------
+[debug] [2026-01-12T06:00:05.620Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy
+[debug] [2026-01-12T06:00:05.621Z] CLI Version:   15.2.1
+[debug] [2026-01-12T06:00:05.621Z] Platform:      win32
+[debug] [2026-01-12T06:00:05.621Z] Node Version:  v22.20.0
+[debug] [2026-01-12T06:00:05.621Z] Time:          Mon Jan 12 2026 11:30:05 GMT+0530 (India Standard Time)
+[debug] [2026-01-12T06:00:05.621Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-01-12T06:00:11.170Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-01-12T06:00:11.171Z] > authorizing via signed-in user (waditya2345@gmail.com)
+[debug] [2026-01-12T06:00:11.171Z] [iam] checking project netflixdemot-86269 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-01-12T06:00:11.173Z] Checked if tokens are valid: true, expires at: 1768200431593
+[debug] [2026-01-12T06:00:11.173Z] Checked if tokens are valid: true, expires at: 1768200431593
+[debug] [2026-01-12T06:00:11.174Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/netflixdemot-86269:testIamPermissions [none]
+[debug] [2026-01-12T06:00:11.174Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/netflixdemot-86269:testIamPermissions x-goog-quota-user=projects/netflixdemot-86269
+[debug] [2026-01-12T06:00:11.175Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/netflixdemot-86269:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-01-12T06:00:12.814Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/netflixdemot-86269:testIamPermissions 200
+[debug] [2026-01-12T06:00:12.814Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/netflixdemot-86269:testIamPermissions {}
+[debug] [2026-01-12T06:00:12.815Z] [iam] error while checking permissions, command may fail: Authorization failed. This account is missing the following required permissions on project netflixdemot-86269:
+
+  firebase.projects.get
+  firebasehosting.sites.update
+[debug] [2026-01-12T06:00:12.815Z] Checked if tokens are valid: true, expires at: 1768200431593
+[debug] [2026-01-12T06:00:12.815Z] Checked if tokens are valid: true, expires at: 1768200431593
+[debug] [2026-01-12T06:00:12.815Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 [none]
+[debug] [2026-01-12T06:00:13.388Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 403
+[debug] [2026-01-12T06:00:13.399Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 {"error":{"code":403,"message":"The caller does not have permission","status":"PERMISSION_DENIED"}}
+[debug] [2026-01-12T06:00:13.400Z] Request to https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 had HTTP Error: 403, The caller does not have permission
+[debug] [2026-01-12T06:00:13.508Z] FirebaseError: Request to https://firebase.googleapis.com/v1beta1/projects/netflixdemot-86269 had HTTP Error: 403, The caller does not have permission
+    at responseToError (C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\responseToError.js:53:12)
+    at RetryOperation._fn (C:\Users\Aditya Kumar\AppData\Roaming\npm\node_modules\firebase-tools\lib\apiv2.js:320:77)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[error] 
+[error] Error: Failed to get Firebase project netflixdemot-86269. Please make sure the project exists and your account has permission to access it.
