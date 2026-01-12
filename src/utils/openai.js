@@ -1,4 +1,4 @@
-
+import OpenAI from "openai/index.mjs";
 
 
 const openai = process.env.REACT_APP_OPENAI_KEY ? new OpenAI({
